@@ -9,7 +9,7 @@ public func configure(_ config: inout Config, _ env: inout Environment, _ servic
 ```
 
 the environmental variables available to you are:
-```ruby
+```
 DB_HOST         // Database host (default is localhost)
 DB_PORT         // Database port (default is 3306)
 DB_USER         // User (default is root)
