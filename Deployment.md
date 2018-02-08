@@ -1,12 +1,12 @@
-- Xcode
+- Xcode - Ondrej
 
 
-- Heroku
-
-
-
-- Docker
+- Heroku - Mikulas
 
 
 
-- AWS
+- Docker - Mikulas
+
+
+
+- AWS - Mikulas?
