@@ -25,3 +25,5 @@ public func configure(_ config: inout Config, _ env: inout Environment, _ servic
     try Boost.configure(boostConfig: &boostConfig, &config, &env, &services)
 }
 ```
+
+You can also enable SQL query logging by setting `DB_LOGGING` environmental variable to `1` or `true`
