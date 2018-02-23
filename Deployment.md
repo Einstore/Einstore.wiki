@@ -1,4 +1,4 @@
-<a href="https://github.com/LiveUI/Boost/wiki/Boost---Documentation" title=""><img src="https://github.com/LiveUI/Boost/raw/master/Other/Images/back.png" alt="" height="44" /></a>
+<h3><a href="https://github.com/LiveUI/Boost/wiki/Boost---Documentation" title=""><img src="https://github.com/LiveUI/Boost/raw/master/Other/Images/back.png" alt="" height="32" /> Back</a></h3>
 
 #### Heroku
 
