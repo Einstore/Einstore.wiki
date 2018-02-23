@@ -65,3 +65,7 @@ vapor xcode --verbose
 
 5. Open `Boost.xcworkspace` and run `Run` sheme on `My Mac`
    You might also want to check schemes arguments and environmental variables to configure connection to your PostgreSQL database and other parameters needed to run Boost.
+
+## Kubernetes
+
+TBD - to be done
