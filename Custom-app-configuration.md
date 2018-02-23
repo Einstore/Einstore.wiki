@@ -23,7 +23,7 @@ LOCAL_ROOT      // Root folder for local file storage, if not set, system will u
 
 ## Boost core
 
-You can configure in your Vapor 3.0 apps `configure.swift` either using custom environmental variables like here:
+You can configure Boost in your custom Vapor 3.0 `configure.swift` file, either by using custom environmental variables like here:
 
 ```swift
 public func configure(_ config: inout Config, _ env: inout Environment, _ services: inout Services) throws {
@@ -33,7 +33,8 @@ public func configure(_ config: inout Config, _ env: inout Environment, _ servic
 }
 ```
 
-or just hardcode the values like here:
+or just hardcoding the values like this:
+
 ```swift
 public func configure(_ config: inout Config, _ env: inout Environment, _ services: inout Services) throws {
     var boostConfig = BoostConfig()
