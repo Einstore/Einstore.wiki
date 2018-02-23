@@ -1,4 +1,4 @@
-<a href="https://github.com/LiveUI/Boost/wiki/Boost---Documentation" title=""><img src="https://github.com/LiveUI/Boost/raw/master/Other/Images/back.png" alt="" height="32" /></a>
+<a href="https://github.com/LiveUI/Boost/wiki/Home" title=""><img src="https://github.com/LiveUI/Boost/raw/master/Other/Images/back.png" alt="" height="32" /></a>
 
 ## Contents
 
