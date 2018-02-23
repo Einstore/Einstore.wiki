@@ -5,6 +5,8 @@ We have already built three for you, a web based one which is distributed direct
 
 XXXXXX Screenshots of all apps 
 
+* [iOS app](https://github.com/manGoweb/Boost-iOS/)
+* [Android app](https://github.com/manGoweb/Boost-Android/)
 
 ## Custom clients
 
