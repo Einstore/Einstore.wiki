@@ -18,36 +18,20 @@ Following will be a configuration screen for your new app:
 <img src="https://github.com/LiveUI/Boost/raw/master/Other/Images/Screens/heroku-add.png" alt="" />
 <i>* Heroku launch app screen where you should configure your store</i>
 
-## Installation process
+## Docker
 
-	- Info about Docker 
-		- Docker compose
-		- Configuring your own database
-	- Installing from repo
-		- Install pre-requisites using an install script from github.com
-		- Manually
-			- Installing Swift
-			- Installing Java
-			- Installing Python (if we don’t convert .py to swift)
-			- Installing MySQL
-	- Embedding boost in your Swift server app
+Firstly install docker, on a mac you can use [Homebrew](https://brew.sh) `brew cask install docker` on any other platform just follow [these instructions](https://docs.docker.com/install/).
 
-#### Docker
+The basic setup to run Boost using docker could be as follows:
 
 ```bash
-docker run -d -p 8080:8080 --name appstore liveui/boost
+docker run -e DB_HOST=postgre.example.com -e DB_PASSWORD=MySup3rS3cr£tP4ssword liveui/boost
 ```
 
-#### macOS
+All parameters available are listed on [Custom app configuration](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration) page.
 
-```bash
-#brew install mysql
-#brew install python
-#brew install java
-brew install boost
-```
 
-#### Ubuntu 16.04 LTS
+#### Ubuntu 16.04 LTS & Swift
 
 ```bash
 #brew install mysql
