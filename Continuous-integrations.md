@@ -1,5 +1,3 @@
-## Continuous integration
-
 You can upload a new build simply by sending the following `curl`
 
 ```ruby
