@@ -3,6 +3,7 @@ Boost is an enterprise mobile app distribution platform. Boost has been made ori
 ## Contents
 
 * [Deployment](https://github.com/LiveUI/Boost/wiki/Deployment)
+   * Learn how to deploy a new appstore
 * [Continuous integration - CI](https://github.com/LiveUI/Boost/wiki/Continuous-integrations)
 * [Configuration](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration)
 * [Integrations](https://github.com/LiveUI/Boost/wiki/Integrations)
