@@ -17,8 +17,12 @@ DB_USER         // User (default is root)
 DB_PASSWORD     // Password (default is nil)
 DB_NAME         // Database name
 
+DB_LOGGING.     // Enable logging for your SQL queries
+
 // Filesystem
 LOCAL_ROOT      // Root folder for local file storage, if not set, system will use `HOME`
+
+
 ```
 
 ## Boost core
