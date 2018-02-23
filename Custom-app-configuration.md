@@ -1,3 +1,28 @@
+<a href="https://github.com/LiveUI/Boost/wiki/Home" title=""><img src="https://github.com/LiveUI/Boost/raw/master/Other/Images/back.png" alt="" height="32" /></a>
+
+## Contents
+
+* [Environmental variables](#environmental-variables)
+* [Boost core](#boost-core)
+
+
+## Environmental variables
+
+Environmental variables are being passed to the app at the start and are as follows
+```
+// Database
+DB_HOST         // Database host (default is localhost)
+DB_PORT         // Database port (default is 3306)
+DB_USER         // User (default is root)
+DB_PASSWORD     // Password (default is nil)
+DB_NAME         // Database name
+
+// Filesystem
+LOCAL_ROOT      // Root folder for local file storage, if not set, system will use `HOME`
+```
+
+## Boost core
+
 You can configure in your Vapor 3.0 apps `configure.swift` either using custom environmental variables like here:
 
 ```swift
@@ -6,15 +31,6 @@ public func configure(_ config: inout Config, _ env: inout Environment, _ servic
     boostConfig.database = DbCore.envConfig(defaultDatabase: "boost")
     try Boost.configure(boostConfig: &boostConfig, &config, &env, &services)
 }
-```
-
-the environmental variables available to you are:
-```
-DB_HOST         // Database host (default is localhost)
-DB_PORT         // Database port (default is 3306)
-DB_USER         // User (default is root)
-DB_PASSWORD     // Password (default is nil)
-DB_NAME         // Database name
 ```
 
 or just hardcode the values like here:
