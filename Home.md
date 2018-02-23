@@ -12,6 +12,8 @@ Boost is an enterprise mobile app distribution platform. Boost has been made ori
    * Integrate boost into any CI known to men
 * [Configuration](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration)
    * Learn how to configure your custom build of boost
+      * [Environmental variables](#environmental-variables)
+      * [Boost core](#boost-core)
 * [Integrations](https://github.com/LiveUI/Boost/wiki/Integrations)
    * Integrate boost into a super customised swift application with custom endpoints and all
 * [Tags](https://github.com/LiveUI/Boost/wiki/Tags)
