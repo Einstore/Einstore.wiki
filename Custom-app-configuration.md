@@ -10,9 +10,9 @@
 
 Environmental variables are being passed to the app at the start and are as follows
 ```
-// Database
+// PostgreSQL Database
 DB_HOST         // Database host (default is localhost)
-DB_PORT         // Database port (default is 3306)
+DB_PORT         // Database port (default is 5432)
 DB_USER         // User (default is root)
 DB_PASSWORD     // Password (default is nil)
 DB_NAME         // Database name
