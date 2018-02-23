@@ -17,7 +17,7 @@ DB_USER         // User (default is root)
 DB_PASSWORD     // Password (default is nil)
 DB_NAME         // Database name
 
-DB_LOGGING.     // Enable logging for your SQL queries
+DB_LOGGING      // Enable logging for your SQL queries (values 1/0 or true/false)
 
 // Filesystem
 LOCAL_ROOT      // Root folder for local file storage, if not set, system will use `HOME`
