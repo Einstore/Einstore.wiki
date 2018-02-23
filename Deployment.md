@@ -13,6 +13,9 @@ Deploying to Heroku is super easy. Just click the button below and follow the on
 
 [![Deploy Boost enterprise appstore to heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/LiveUI/Boost)
 
+<img src="https://github.com/LiveUI/Boost/raw/master/Other/Images/Screens/heroku-add.png" alt="" />
+<i>* Heroku launch app screen where you should configure your store</i>
+
 ## Installation process
 
 	- Info about Docker 
