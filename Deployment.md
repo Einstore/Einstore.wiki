@@ -42,7 +42,6 @@ It is very easy to run Boost from a Docker on macOS. If you have your PostgreSQL
 ```bash
 docker run \
     -e DB_HOST=docker.for.mac.host.internal \
-    -e DB_PORT=5432 \
     -e DB_USER=boost \
     -e DB_PASSWORD=aaaaaa \
     -e DB_NAME=boost \
