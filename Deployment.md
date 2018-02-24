@@ -27,7 +27,10 @@ Firstly install docker, on a mac you can use [Homebrew](https://brew.sh) `brew c
 The basic setup to run Boost using docker could be as follows:
 
 ```bash
-docker run -e DB_HOST=postgre.example.com -e DB_PASSWORD=MySup3rS3cr£tP4ssword liveui/boost
+docker run \
+    -e DB_HOST=postgre.example.com \
+    -e DB_PASSWORD=MySup3rS3cr£tP4ssword \
+    liveui/boost
 ```
 
 All parameters available are listed on [Custom app configuration](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration) page.
