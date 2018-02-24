@@ -32,6 +32,22 @@ docker run -e DB_HOST=postgre.example.com -e DB_PASSWORD=MySup3rS3cr£tP4ssword 
 
 All parameters available are listed on [Custom app configuration](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration) page.
 
+#### Docker on macOS
+
+It is very easy to run Boost from a Docker on macOS. If you have your PostgreSQL database hosted locally you can run something like:
+
+```bash
+docker run \
+    -e DB_HOST=docker.for.mac.host.internal \
+    -e DB_PORT=5432 \
+    -e DB_USER=boost \
+    -e DB_PASSWORD=aaaaaa \
+    -e DB_NAME=boost \
+    -p 80:8080 \
+    liveui/boost
+```
+
+where `docker.for.mac.host.internal` points to the IP address of your host, whatever it is while `-p 80:8080` exposes internal port 8080 (used by Boost) to your port 80. Try `http://localhost/ping` to test.
 
 ## Xcode
 
