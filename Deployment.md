@@ -51,6 +51,8 @@ docker run \
 
 where `docker.for.mac.host.internal` points to the IP address of your host, whatever it is while `-p 80:8080` exposes internal port 8080 (used by Boost) to your port 80. Try `http://localhost/ping` to test.
 
+For the full set of available environmental variables please refer to the [Configuration](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration#environmental-variables).
+
 ## Xcode
 
 If you are using a mac and have Xcode installed on your machine, you can clone the repo and do the installation manually. Feel free to skip the installation steps if you have these tools available.
