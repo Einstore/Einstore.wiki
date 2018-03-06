@@ -10,6 +10,7 @@
 * [Continuous integration](https://github.com/LiveUI/Boost/wiki/Continuous-integrations)
 * [Configuration](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration)
    * [Environmental variables](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration#environmental-variables)
+   * [Xcode](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration#xcode)
    * [Boost core](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration#boost-core)
 * [Integrations](https://github.com/LiveUI/Boost/wiki/Integrations)
 * [Tags](https://github.com/LiveUI/Boost/wiki/Tags)
