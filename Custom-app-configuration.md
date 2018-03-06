@@ -40,6 +40,8 @@ To configure environmental variables in Xcode, edit the `Run` scheme and set the
    <i><small>* Editting environmental variables in a scheme</small></i>
 </p>
 
+> To change a port on which your boost app will be running, enable and edit the `Arguments passed on launch` section.
+
 ## Boost core
 
 You can configure Boost in your custom Vapor 3.0 `configure.swift` file, either by using custom environmental variables like here:
