@@ -30,8 +30,10 @@ LOCAL_ROOT      // Root folder for local file storage, if not set, system will u
 
 To configure environmental variables in Xcode, edit the `Run` scheme and set these directly onto the target.
 
-<img src="https://raw.githubusercontent.com/wiki/LiveUI/Boost/Images/xcode/select-scheme.png" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/LiveUI/Boost/Images/xcode/select-scheme.png" alt="" />
 <i><small>* List of schemes</small></i>
+
+
 <img src="https://raw.githubusercontent.com/wiki/LiveUI/Boost/Images/xcode/edit-scheme.png" alt="" /> 
 <i><small>* Editting environmental variables in a scheme</small></i>
 
