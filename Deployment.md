@@ -7,8 +7,4 @@
 * [Heroku](https://github.com/LiveUI/Boost/wiki/Heroku)
 * [Docker](https://github.com/LiveUI/Boost/wiki/Docker)
 * [Xcode](https://github.com/LiveUI/Boost/wiki/Xcode)
-* [Kubernetes](#kubernetes)
-
-
-
-TBD - to be done
+* [Kubernetes](#kubernetes) - TBD (to be done)
