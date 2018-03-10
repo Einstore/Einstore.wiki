@@ -4,9 +4,9 @@ Boost is an enterprise mobile app distribution platform. Boost has been made ori
 
 * [Deployment](https://github.com/LiveUI/Boost/wiki/Deployment)
    * Learn how to deploy a new appstore using:
-      * [Heroku](https://github.com/LiveUI/Boost/wiki/Deployment#heroku)
-      * [Docker](https://github.com/LiveUI/Boost/wiki/Deployment#docker)
-      * [Xcode](https://github.com/LiveUI/Boost/wiki/Deployment#xcode)
+      * [Heroku](https://github.com/LiveUI/Boost/wiki/Heroku)
+      * [Docker](https://github.com/LiveUI/Boost/wiki/Docker)
+      * [Xcode](https://github.com/LiveUI/Boost/wiki/Xcode)
       * [Kubernetes](https://github.com/LiveUI/Boost/wiki/Deployment#kubernetes) - TBD
 * [Continuous integration - CI](https://github.com/LiveUI/Boost/wiki/Continuous-integrations)
    * Integrate boost into any CI known to men
