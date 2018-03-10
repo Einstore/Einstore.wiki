@@ -6,3 +6,4 @@ Following will be a configuration screen for your new app:
 
 <img src="https://github.com/LiveUI/Boost/raw/master/Other/Images/Screens/heroku-add.png" alt="" />
 <i>* Heroku launch app screen where you should configure your store</i>
+<i>** There might be more fields on the configuration page</i>
