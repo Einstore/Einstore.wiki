@@ -4,7 +4,7 @@
 ### Content
 * [Deployment](https://github.com/LiveUI/Boost/wiki/Deployment)
    * [Heroku](https://github.com/LiveUI/Boost/wiki/Heroku)
-   * [Docker](https://github.com/LiveUI/Boost/wiki/Deployment#docker)
+   * [Docker](https://github.com/LiveUI/Boost/wiki/Docker)
    * [Xcode](https://github.com/LiveUI/Boost/wiki/Deployment#xcode)
    * [Kubernetes](https://github.com/LiveUI/Boost/wiki/Deployment#kubernetes)
 * [Continuous integration](https://github.com/LiveUI/Boost/wiki/Continuous-integrations)
