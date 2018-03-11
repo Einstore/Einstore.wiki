@@ -1,6 +1,6 @@
 Firstly install docker, on a mac you can use [Homebrew](https://brew.sh) `brew cask install docker` on any other platform just follow [these instructions](https://docs.docker.com/install/).
 
-> Please note that Boost Docker image doesn't come with a PostgreSQL database so you need to have one at hand in order for the system to work.
+> Please note that Boost Docker image doesn't come with a PostgreSQL database so you need to have one at hand in order for the system to work. For more information oh how to install PostgreSQL please refer to the following [page](https://www.postgresql.org/download/).
 
 The basic setup to run Boost using docker could be as follows:
 
