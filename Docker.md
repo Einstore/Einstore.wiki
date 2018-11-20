@@ -24,7 +24,7 @@ docker run \
     -e APICORE_DATABASE_PASSWORD=MySup3rS3cr£tP4ssword \
     -e APICORE_DATABASE_PORT=5432 \
     -e APICORE_DATABASE_USER=boost \
-    -e APICORE_JWT_SECRET=secret \
+    -e APICORE_JWT_SECRET= SOMETHINGmoreSECRETthenTHIS \
     -e APICORE_SERVER_NAME=Booster \
     -e APICORE_SERVER_URL=http://appstore.example.com \
     -e APICORE_STORAGE_LOCAL_ROOT=/home/Boost \
@@ -39,10 +39,13 @@ It is very easy to run Boost from a Docker on macOS. If you have your PostgreSQL
 
 ```bash
 docker run \
-    -e DB_HOST=docker.for.mac.host.internal \
-    -e DB_USER=boost \
-    -e DB_PASSWORD=aaaaaa \
-    -e DB_NAME=boost \
+    -e APICORE_DATABASE_DATABASE=boost \
+    -e APICORE_DATABASE_HOST=docker.for.mac.host.internal \
+    -e APICORE_DATABASE_PASSWORD=MySup3rS3cr£tP4ssword \
+    -e APICORE_DATABASE_USER=boost \
+    -e APICORE_JWT_SECRET=SOMETHINGmoreSECRETthenTHIS \
+    -e APICORE_SERVER_NAME=Booster \
+    -e APICORE_STORAGE_LOCAL_ROOT=/home/Boost \
     -p 80:8080 \
     liveui/boost
 ```
