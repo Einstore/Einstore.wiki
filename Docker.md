@@ -11,6 +11,7 @@ or
 ```bash
 make run
 ```
+*More on `make` on (Makefile page)[https://github.com/LiveUI/Boost/wiki/Makefile]*
 
 ## Using Dockerfile
 
