@@ -1,15 +1,32 @@
 Firstly install docker, on a mac you can use [Homebrew](https://brew.sh) `brew cask install docker` on any other platform just follow [these instructions](https://docs.docker.com/install/).
 
-> Please note that Boost Docker image doesn't come with a PostgreSQL database so you need to have one at hand in order for the system to work. For more information oh how to install PostgreSQL please refer to the following [page](https://www.postgresql.org/download/).
+## Using Docker compose
 
-> To build Boost and test everything compiles as it supposed to, you can do `make build`
+To run an instance of Boost with database and admin panel all configured you can use docker compose.
+
+```bash
+docker-compose up
+```
+or
+```bash
+make run
+```
+
+## Using Dockerfile
 
 The basic setup to run Boost using docker could be as follows:
 
 ```bash
 docker run \
-    -e DB_HOST=postgre.example.com \
-    -e DB_PASSWORD=MySup3rS3cr£tP4ssword \
+    -e APICORE_DATABASE_DATABASE=boost \
+    -e APICORE_DATABASE_HOST=postgre.example.com \
+    -e APICORE_DATABASE_PASSWORD=MySup3rS3cr£tP4ssword \
+    -e APICORE_DATABASE_PORT=5432 \
+    -e APICORE_DATABASE_USER=boost \
+    -e APICORE_JWT_SECRET=secret \
+    -e APICORE_SERVER_NAME=Booster \
+    -e APICORE_SERVER_URL=http://appstore.example.com \
+    -e APICORE_STORAGE_LOCAL_ROOT=/home/Boost \
     liveui/boost
 ```
 
