@@ -23,7 +23,7 @@
 * If you want to install demo data, fire the „Demo“ endpoint once as well
 
 # Admin
-* Clone the [boost admin repository]()
+* Clone the boost admin repository
 * Install yarn: `npm install -g yarn`
 * Open the terminal in the root folder of the boost admin project
 * Install libraries with: `yarn install`
