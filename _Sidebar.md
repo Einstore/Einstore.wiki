@@ -7,6 +7,7 @@
    * [Docker](https://github.com/LiveUI/Boost/wiki/Docker)
    * [Xcode](https://github.com/LiveUI/Boost/wiki/Xcode)
    * [Kubernetes](https://github.com/LiveUI/Boost/wiki/Deployment#kubernetes) - TBD
+* [Instalation without docker](https://github.com/LiveUI/Boost/wiki/Installation-without-Docker)
 * [Continuous integration](https://github.com/LiveUI/Boost/wiki/Continuous-integrations)
 * [Configuration](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration)
    * [Environmental variables](https://github.com/LiveUI/Boost/wiki/Custom-app-configuration#environmental-variables)
