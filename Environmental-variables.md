@@ -1,3 +1,4 @@
+  ```
   APICORE_SERVER_NAME: "Einstore"
   APICORE_SERVER_URL: "https://api.string.cz/"
   APICORE_SERVER_INTERFACE: "https://appstore.string.cz/"
@@ -26,3 +27,4 @@
   APICORE_STORAGE_S3_ACCESS_KEY: string
   APICORE_STORAGE_S3_SECRET_KEY: string
   APICORE_STORAGE_S3_SECURITY_TOKEN: string
+```
