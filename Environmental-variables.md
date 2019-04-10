@@ -1,9 +1,13 @@
 ### Variables
 
-APICORE_SERVER_NAME: "Einstore"
+[APICORE_SERVER_NAME](#APICORE_SERVER_NAME) - Server name
+
 APICORE_SERVER_URL: "https://api.string.cz/"
+
 APICORE_SERVER_INTERFACE: "https://appstore.string.cz/"
+
 APICORE_SERVER_PATH_PREFIX: "api"
+
 APICORE_SERVER_MAX_UPLOAD_FILESIZE: 800
 
 APICORE_JWT_SECRET: string
