@@ -1,1 +1,1 @@
-[Boost](http://www.boostappstore.com) is a [LiveUI](http://www.liveui.io) product built in cooperation with [manGoweb](http://www.mangoweb.cz/en)
+[Einstore](http://www.einstore.io) is a product built in a lovely cooperation with [manGoweb](http://www.mangoweb.cz/en)
