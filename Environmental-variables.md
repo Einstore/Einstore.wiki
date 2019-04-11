@@ -43,7 +43,7 @@
 - [APICORE_AUTH_GITHUB_API](#APICORE_AUTH_GITHUB_API) - string, optional
 - [APICORE_AUTH_GITHUB_TEAMS](#APICORE_AUTH_GITHUB_TEAMS) - array, optional
 
-### Details
+### Server
 
 #### APICORE_SERVER_NAME
 
@@ -78,6 +78,8 @@ Maximum file upload file size in Mb, default is **50**, recommended 800
 
 Default value is `secret` which will cause application to crash in production mode. Please set a secure random string to this variable to ensure your signing JWT tokens won't be open to exploitation
 
+### Database
+
 #### APICORE_DATABASE_HOST
 
 PostgreSQL database host url
@@ -102,6 +104,8 @@ PostgreSQL database password
 
 Default `false`. Enable logging of all SQL queries into the command line
 
+### Emailing
+
 #### APICORE_MAIL_EMAIL
 
 Sender email for all email communication originating from the server (forgotten password, registrations, etc). (ex. `no-reply@example.com`)
@@ -113,6 +117,8 @@ Domain name from your Mailgun account (SMTP will be supported later)
 #### APICORE_MAIL_MAILGUN_KEY
 
 API key from your Mailgun account
+
+### S3 file storage
 
 #### APICORE_STORAGE_S3_ENABLED
 
@@ -133,6 +139,8 @@ S3 access key
 #### APICORE_STORAGE_S3_SECRET_KEY
 
 S3 secret key
+
+### Github authentication
 
 #### APICORE_AUTH_GITHUB_ENABLED
 
@@ -160,4 +168,3 @@ Default `https://api.github.com`. Used to retrieve user info after successful au
 Optional. Coma separated list, of server-wide Github organisations, allowed to login using Github.
 
 > Further settings will be available at the Team level in the Einstore admin panel
-
