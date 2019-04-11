@@ -39,6 +39,9 @@
 - [APICORE_AUTH_GITHUB_ENABLED](#APICORE_AUTH_GITHUB_ENABLED) - boolean, optional
 - [APICORE_AUTH_GITHUB_CLIENT](#APICORE_AUTH_GITHUB_CLIENT) - string, optional
 - [APICORE_AUTH_GITHUB_SECRET](#APICORE_AUTH_GITHUB_SECRET) - string, optional
+- [APICORE_AUTH_GITHUB_HOST](#APICORE_AUTH_GITHUB_HOST) - string, optional
+- [APICORE_AUTH_GITHUB_API](#APICORE_AUTH_GITHUB_API) - string, optional
+- [APICORE_AUTH_GITHUB_TEAMS](#APICORE_AUTH_GITHUB_TEAMS) - array, optional
 
 ### Details
 
@@ -143,3 +146,18 @@ Github oAuth app client ID
 #### APICORE_AUTH_GITHUB_SECRET
 
 Github oAuth app secret
+
+#### APICORE_AUTH_GITHUB_HOST
+
+Default `https://github.com`. Used to initiate the login process
+
+#### APICORE_AUTH_GITHUB_API
+
+Default `https://api.github.com`. Used to retrieve user info after successful authentication
+
+#### APICORE_AUTH_GITHUB_TEAMS
+
+Optional. Coma separated list, of server-wide Github organisations, allowed to login using Github.
+
+> Further settings will be available at the Team level in the Einstore admin panel
+
