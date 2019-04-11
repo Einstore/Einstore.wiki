@@ -1,4 +1,4 @@
-Tags are very important part of the platform, they are the heart and soul of Boost. Tags are used to sort and find the right build you are looking for, to identify a release or to inform your testers of what is included in the build.
+Tags are very important part of the platform, they are the heart and soul of Einstore. Tags are used to sort and find the right build you are looking for, to identify a release or to inform your testers of what is included in the build.
 
 When uploading the build you can specify any number of tags like versions of specific libraries, API integrations or just whatever else you might think of.
 
