@@ -9,7 +9,7 @@ curl \
    -X POST \
    -H "Authorization: Token XXXXXX-XXXXXX-XXXXXX-XXXX" \
    -d @myfilename \
-   https://api.example.com/apps?tags=crashlytics_1.35|bumpup_2.0|ci_build|Branch:%20master
+   https://api.example.com/apps?tags=crashlytics_1.35|bumpup_2.0|ci_build|example%20tag|Branch:%20master
 ```
 
 Previous example will upload called `Boost-Client.apk` into your appstore and creates following tags: `crashlytics_1.35`, `bumpup_2.0`, `ci_build`, `example tag` and `Branch: master`. You can later search your appstore and filter builds by them.
