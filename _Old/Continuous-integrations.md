@@ -10,13 +10,13 @@ curl \
 
 The upload URL takes the following GET (query string) parameters:
 
-#### Tags
+### Tags
 
 Format: `/apps?tags=tag1|tag2|tag3`.
 
 More on tags [here](https://github.com/Einstore/Einstore/wiki/Tags)
 
-#### Source control
+### Source control
 
 You can include three values for your commit or PR (or MR for merge request). These are an `id` (or a commit hash), `url` and a `message`. All three are optional and interface will be generated with whatever info you pass through.
 
@@ -26,14 +26,14 @@ _**Commit**_ example `/apps?sc[commit][id]={id}&sc[commit][url]={url}&sc[commit]
 
 _**PR**_ example `/apps?sc[pr][id]={id}&sc[pr][url]={url}&sc[pr][message]={message}`
 
-#### Project management
+### Project management
 
 Project management values work on the same principle as the source control. You can specify three values, `id`, `url` and a `message`. As the link needs to be generated on the CI, you can use any project management or bug tracking system available and connect it to the Einstore.
 
 _**Example**_ `/apps?pm[ticket][id]={id}&pm[ticket][url]={url}&pm[ticket][message]={message}`
 
 
-#### Full example
+### Full example
 
 ```
 apps
