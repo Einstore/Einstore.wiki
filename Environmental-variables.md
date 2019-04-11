@@ -167,4 +167,6 @@ Default `https://api.github.com`. Used to retrieve user info after successful au
 
 Optional. Coma separated list, of server-wide Github organisations, allowed to login using Github.
 
+Example: `Apple,Einstore,manGoweb,LiveUI`
+
 > Further settings will be available at the Team level in the Einstore admin panel
