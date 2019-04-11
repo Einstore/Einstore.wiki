@@ -12,13 +12,40 @@ The upload URL takes the following GET (query string) parameters:
 
 #### Tags
 
-Format: `?tags=tag1|tag2|tag3`; more on tags [here](https://github.com/Einstore/Einstore/wiki/Tags)
+Format: `/apps?tags=tag1|tag2|tag3`.
+
+More on tags [here](https://github.com/Einstore/Einstore/wiki/Tags)
 
 #### Source control
 
-_**Commit**_
+You can include three values for your commit or PR (or MR for merge request). These are an `id` (or a commit hash), `url` and a `message`. All three are optional and interface will be generated with whatever info you pass through.
 
+The commit and PR (MR) don't have to originate from git, all three values will take any string so you can use any existing source control system you are already comfortable with.
+
+_**Commit**_ example `/apps?sc[commit][id]={id}&sc[commit][url]={url}&sc[commit][message]={message}`
+
+_**PR**_ example `/apps?sc[pr][id]={id}&sc[pr][url]={url}&sc[pr][message]={message}`
 
 #### Project management
+
+Project management values work on the same principle as the source control. You can specify three values, `id`, `url` and a `message`. As the link needs to be generated on the CI, you can use any project management or bug tracking system available and connect it to the Einstore.
+
+_**Example**_ `/apps?pm[ticket][id]={id}&pm[ticket][url]={url}&pm[ticket][message]={message}`
+
+
+#### Full example
+
+```
+apps
+   ?token={{TEST_UPLOAD_KEY}}
+   &tags=boost|bricks|bricklayer_1.2.3|mortar_v12
+   &pm[ticket][url]=http://jira.example.com/tickets?id=123456
+   &pm[ticket][message]=Build a wall, big wall, we are good at building walls!\nVERY GOOD!
+   &sc[commit][id]=ig84rtx1984r9h2837yrx28
+   &sc[commit][url]=http://github.example.com/commit/ig84rtx1984r9h2837yrx28
+   &sc[commit][message]=Another brick in the wall!
+   &sc[pr][url]=http://github.example.com/pull/6
+   &sc[pr][message]=Adding bricks\nAnd mortar
+```
 
    
