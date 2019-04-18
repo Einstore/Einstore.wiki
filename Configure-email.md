@@ -1,8 +1,8 @@
 Mailing is configured through two optional environmental variables based on the service you would like to use.
 
 Available are:
-* SMTP
-* Mailgun API
+* [SMTP](#SMTP)
+* [Mailgun API](#MAILGUN_API)
 
 #### SMTP
 
