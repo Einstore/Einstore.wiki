@@ -43,6 +43,15 @@
 - [APICORE_AUTH_GITHUB_API](#APICORE_AUTH_GITHUB_API) - string, optional
 - [APICORE_AUTH_GITHUB_TEAMS](#APICORE_AUTH_GITHUB_TEAMS) - array, optional
 
+#### Github authentication
+
+- [APICORE_AUTH_GITLAB_ENABLED](#APICORE_AUTH_GITLAB_ENABLED) - boolean, optional
+- [APICORE_AUTH_GITLAB_APPLICATION](#APICORE_AUTH_GITLAB_APPLICATION) - string, optional
+- [APICORE_AUTH_GITLAB_SECRET](#APICORE_AUTH_GITLAB_SECRET) - string, optional
+- [APICORE_AUTH_GITLAB_HOST](#APICORE_AUTH_GITLAB_HOST) - string, optional
+- [APICORE_AUTH_GITLAB_API](#APICORE_AUTH_GITHUB_API) - string, optional
+- [APICORE_AUTH_GITLAB_GROUPS](#APICORE_AUTH_GITLAB_GROUPS) - array, optional
+
 ### Server
 
 #### APICORE_SERVER_NAME
@@ -166,6 +175,33 @@ Default `https://api.github.com`. Used to retrieve user info after successful au
 #### APICORE_AUTH_GITHUB_TEAMS
 
 Optional. Coma separated list, of server-wide Github organisations, allowed to login using Github.
+
+### Github authentication
+
+#### APICORE_AUTH_GITLAB_ENABLED
+
+Default `false`. Enable Gitlab authentication
+> Available in `/info`
+
+#### APICORE_AUTH_GITLAB_APPLICATION
+
+Application identifier
+
+#### APICORE_AUTH_GITLAB_SECRET
+
+Application secret
+
+#### APICORE_AUTH_GITLAB_HOST
+
+URL of the authentication server; Default if `https://gitlab.com`
+
+#### APICORE_AUTH_GITHUB_API
+
+URL of the API server; Default if `https://gitlab.com/api/v4`
+
+#### APICORE_AUTH_GITLAB_GROUPS
+
+Reserved, currently not in use
 
 Example: `Apple,Einstore,manGoweb,LiveUI`
 
