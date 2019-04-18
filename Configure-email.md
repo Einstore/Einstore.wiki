@@ -8,7 +8,7 @@ Available are:
 
 SMTP is configured via `APICORE_MAIL_SMTP` and through a single connection string in a `smtp_server;username;password;port` format. The port is optional and defaults to `25`
 
-An example connection string would be `smtp.mailgun.org;postmaster@example.com;537ea7afcc3206cc327d76e7b1874efd;25`
+An example connection string would be `smtp.mailgun.org;postmaster@example.com;537ea7afcc3206cc327d76e7b1874efd`
 
 #### Mailgun API
 
