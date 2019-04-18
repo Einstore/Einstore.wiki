@@ -14,7 +14,7 @@ brew install vapor
 
 ##### 3. Clone Boost repo
 ```bash
-git clone git@github.com:LiveUI/Boost.git
+git clone git@github.com: Einstore/Einstore.git
 ```
 
 ##### 4. Update all dependencies
