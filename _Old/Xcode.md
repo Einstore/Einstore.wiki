@@ -30,3 +30,5 @@ vapor xcode --verbose
    You might also want to check schemes arguments and environmental variables to configure connection to your PostgreSQL database and other parameters needed to run Boost.
 
 > To configure your environmental variables edit Run scheme and see pre-set settings
+
+##### 6. Set PostgreSQL credentials through environmental variables. System will automatically look for database `apicore`, user `apicore` and password `aaaaaa`. On a mac, test database needs to have `-test` suffix; ex: `apicore-test`
