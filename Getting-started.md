@@ -6,4 +6,4 @@ make install-db
 make up
 ```
 
-> We are working omn scripts that will help you deploy to production environments at the moment and will update this page once these are ready
+> We are working on scripts that will help you deploy to production environments at the moment and will update this page once these are ready
