@@ -35,8 +35,8 @@ _**Example**_ `/apps?pm[ticket][id]={id}&pm[ticket][url]={url}&pm[ticket][messag
 
 ### Full example
 
-```
-apps
+```bash
+/apps
    ?token={{TEST_UPLOAD_KEY}}
    &tags=boost|bricks|bricklayer_1.2.3|mortar_v12
    &pm[ticket][url]=http://jira.example.com/tickets?id=123456
