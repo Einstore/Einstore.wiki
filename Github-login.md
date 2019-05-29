@@ -1,6 +1,6 @@
 It is possible to use Github as a single-sign-on service for Einstore.
 
-### Setup github application
+### Setup a Github OAuth application
 
 In order to setup the authentication you will need a Github OAuth application which handles the authentication and generates a callback payload which will be sent back to your Einstore.
 
