@@ -18,7 +18,7 @@ The available data is as follows:
       "registered": 580859140.80916405,
       "firstname": "Ondrej",
       "username": "rafiki",
-      "email": "rafaj@liveui.io",
+      "email": "rafaj@example.com",
       "verified": false,
       "su": false,
       "disabled": false
