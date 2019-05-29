@@ -1,7 +1,7 @@
 All email templates can be configured through a template package, the basic one is located on https://github.com/Einstore/BaseEmailTemplates and should serve as an example package you can create for your instance of Einstore.
 
 * [Basic variables available in all templates](Basic-email-template-variables)
-* [New Build Template](https://github.com/Einstore/Einstore/wiki/New-build-email-template)
+* [New Build Template](New-build-email-template)
 
 The package consists of a package file in a json format which consists of an array with template names and a link to the resource. The resource can be hosted wherever as long as Einstore can reach it during its launch process.
 
