@@ -5,6 +5,7 @@
 Apart from basic user and system variables mentioned above, the following is available for this template:
 
 **#{verification}** - Authentication code only
+
 **#{link}** - Link which consists of the link send from the frontend application and an appended `token` parameter
 
 The available data is as follows:
