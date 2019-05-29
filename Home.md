@@ -1,3 +1,5 @@
+## Einstore documentation
+
 * [Getting started](Getting-started)
 * [Environmental variables](Environmental-variables)
 * [Tags](Tags)
