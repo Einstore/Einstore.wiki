@@ -13,6 +13,8 @@ You can access these variables through the following (dot) syntax:
 </body>
 ```
 
+More on the available tags and template syntax can be found on Vapor/[Leaf documentation page](https://docs.vapor.codes/3.0/leaf/overview/)
+
 The JSON representation of all available variables is as follows:
 
 ```json
