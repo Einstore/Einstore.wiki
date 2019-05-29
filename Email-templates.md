@@ -45,6 +45,6 @@ The package consists of a package file in a json format which consists of an arr
 ```
 <small><i>Example package file</i></small>
 
-> Relative links won't work, all template needs to be referenced in an absolute URL
+> Relative links won't work, all templates need to be referenced in an absolute URL
 
 To point Einstore to a custom package you need to change `APICORE_MAIL_TEMPLATES` environmental variable, this needs to be in a string format of a full link.
