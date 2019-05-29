@@ -1,6 +1,6 @@
 To upload a build you have to send the binary in a POST request to the `/apps` endpoint authorised with an upload token. Admins or developers can generate upload API keys in an admin panel. Tokens should be sent in a `Authorization` header as a Token value.
 
-```ruby
+```bash
 curl \
    -X POST \
    -H "Authorization: Token XXXXXX-XXXXXX-XXXXXX-XXXX" \
@@ -35,7 +35,7 @@ _**Example**_ `/apps?pm[ticket][id]={id}&pm[ticket][url]={url}&pm[ticket][messag
 
 ### Full example
 
-```bash
+```
 /apps
    ?token={{TEST_UPLOAD_KEY}}
    &tags=boost|bricks|bricklayer_1.2.3|mortar_v12
