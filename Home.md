@@ -10,6 +10,7 @@
 
 ### Integrations
 * [CI - Continuous integration](Continuous-integrations)
+* [Github login](Github-login)
 
 ### Development
 * [Running in Xcode](Xcode)
