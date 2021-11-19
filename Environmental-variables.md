@@ -176,7 +176,7 @@ Default `https://api.github.com`. Used to retrieve user info after successful au
 
 Optional. Coma separated list, of server-wide Github organisations, allowed to login using Github.
 
-### Github authentication
+### Gitlab authentication
 
 #### APICORE_AUTH_GITLAB_ENABLED
 
