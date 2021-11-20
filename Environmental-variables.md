@@ -7,6 +7,13 @@
 - [APICORE_SERVER_PATH_PREFIX](#APICORE_SERVER_PATH_PREFIX) - string, optional
 - [APICORE_SERVER_MAX_UPLOAD_FILESIZE](#APICORE_SERVER_MAX_UPLOAD_FILESIZE) - number, 50
 
+#### Login
+- APICORE_AUTH_ALLOW_LOGIN - boolean, optional
+- APICORE_AUTH_ALLOW_REGISTRATIONS - boolean, optional
+- APICORE_AUTH_REGISTRATION_DOMAINS - string, optional (comma separated)
+- APICORE_AUTH_ALLOW_INVITATIONS - boolean, optional
+- APICORE_AUTH_INVITATION_DOMAINS - string, optional (comma separated)
+
 #### Security
 
 - [APICORE_JWT_SECRET](#APICORE_JWT_SECRET) - string, required
