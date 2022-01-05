@@ -5,14 +5,14 @@ curl \
    -X POST \
    -H "Authorization: Token XXXXXX-XXXXXX-XXXXXX-XXXX" \
    -d @myfilename \
-   https://api.example.com/apps
+   https://api.example.com/builds
 ```
 
 The upload URL takes the following GET (query string) parameters:
 
 ### Tags
 
-Format: `/apps?tags=tag1|tag2|tag3`.
+Format: `/builds?tags=tag1|tag2|tag3`.
 
 More on tags [here](https://github.com/Einstore/Einstore/wiki/Tags)
 
@@ -22,21 +22,21 @@ You can include three values for your commit or PR (or MR for merge request). Th
 
 The commit and PR (MR) don't have to originate from git, all three values will take any string so you can use any existing source control system you are already comfortable with.
 
-_**Commit**_ example `/apps?sc[commit][id]={id}&sc[commit][url]={url}&sc[commit][message]={message}`
+_**Commit**_ example `/builds?sc[commit][id]={id}&sc[commit][url]={url}&sc[commit][message]={message}`
 
-_**PR**_ example `/apps?sc[pr][id]={id}&sc[pr][url]={url}&sc[pr][message]={message}`
+_**PR**_ example `/builds?sc[pr][id]={id}&sc[pr][url]={url}&sc[pr][message]={message}`
 
 ### Project management
 
 Project management values work on the same principle as the source control. You can specify three values, `id`, `url` and a `message`. As the link needs to be generated on the CI, you can use any project management or bug tracking system available and connect it to the Einstore.
 
-_**Example**_ `/apps?pm[ticket][id]={id}&pm[ticket][url]={url}&pm[ticket][message]={message}`
+_**Example**_ `/builds?pm[ticket][id]={id}&pm[ticket][url]={url}&pm[ticket][message]={message}`
 
 
 ### Full example
 
 ```
-/apps
+/builds
    ?token={{TEST_UPLOAD_KEY}}
    &tags=boost|bricks|bricklayer_1.2.3|mortar_v12
    &pm[ticket][url]=http://jira.example.com/tickets?id=123456
